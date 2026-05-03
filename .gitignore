@@ -1,0 +1,16 @@
+# 🔒 Environment variables (MOST IMPORTANT)
+.env
+
+# 🗂 Database file
+users.db
+
+# 📄 Generated PDFs folder
+generated_pdfs/
+
+# ⚙️ Python cache files
+__pycache__/
+*.pyc
+
+# 🖥 System files
+.DS_Store
+Thumbs.db
